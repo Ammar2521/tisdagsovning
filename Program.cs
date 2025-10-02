@@ -5,11 +5,15 @@
         static void Main(string[] args)
         {
             Console.WriteLine("skriv ditt nman");
-            String Nemoooo = Console.ReadLine();
+            string Nemoooo = Console.ReadLine();
+           
 
-            Console.WriteLine($" hej {Nemoooo}");
+
+            
+            Console.WriteLine($" hej {Nemoooo} ");
 
 
         }
     }
 }
+
